@@ -1,0 +1,8 @@
+python3.13 -m venv venv
+/venv/Scripts/activate
+virtualenv version
+packages: pypi.org
+pip install -r requirements.txt
+uvicorn main:app --reload
+fastapi dev main.py
+docker pull python:3.13.9
